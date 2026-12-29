@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Signal Mapper</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="fit">Fit</string>
+    <string name="csv">CSV</string>
+    <string name="delete">Delete</string>
+    <string name="filter">Which points to show</string>
+    <string name="close_details">Close point details</string>
+    <string name="recording_status">Recording · %1$s</string>
+    <string name="map_key">Map key</string>
+    <string name="key_banner">No map background yet: tap to add a free CARTO map key. Recording works without it.</string>
+    <string name="key_explanation">CARTO, which provides the map, requires a key. It is free for personal use.\n\nTap Get a key, sign up on CARTO\'s site, then paste the key here.</string>
+    <string name="get_key">Get a key</string>
+    <string name="save">Save</string>
+</resources>
